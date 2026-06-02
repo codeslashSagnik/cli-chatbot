@@ -1,4 +1,4 @@
-# 🤖 Company CLI Chatbot - Quick Start Guide
+ Company CLI Chatbot - Quick Start Guide
 
 Welcome to the Company CLI Chatbot! This tool lets you ask natural language questions about your company's employees, roles, and assets using Google's Gemini AI and a local SQLite database.
 
